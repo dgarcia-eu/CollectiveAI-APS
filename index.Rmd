@@ -23,6 +23,33 @@ layout: true
 <div class="my-footer"><span><b>Collective Behavior of AI Agents</b></span></div> 
 
 ---
+
+</br>
+</br>
+</br>
+</br>
+</br>
+# 1. Collective Behavior of AI agents
+
+# 2. Risk: Collective Misalignment
+
+# 3. Opportunity: Social Simulation
+
+---
+
+</br>
+</br>
+</br>
+</br>
+</br>
+# **1. Collective Behavior of AI agents**
+
+# 2. Risk: Collective Misalignment
+
+# 3. Opportunity: Social Simulation
+
+---
+
 # AI Agents are Social Actors
 
 .center[![:scale 100%](figures/AI-society.svg)]
@@ -34,14 +61,14 @@ layout: true
 
 ---
 
-layout: true
-<div class="my-footer"><span><a href="https://arxiv.org/abs/2601.05384"><b> Conformity and Social Impact on AI Agents. 
-A. Bellina, G. De Marzo, D. Garcia. (2026)</b></a></span></div> 
-
----
 # Social Influence on AI Agents
 
 .center[![:scale 100%](figures/AI-society-3.svg)]
+
+---
+layout: true
+<div class="my-footer"><span><a href="https://arxiv.org/abs/2601.05384"><b> Conformity and Social Impact on AI Agents. 
+A. Bellina, G. De Marzo, D. Garcia. (2026)</b></a></span></div> 
 
 ---
 
@@ -63,12 +90,15 @@ A. Bellina, G. De Marzo, D. Garcia. (2026)</b></a></span></div>
 ---
 
 layout: true
-<div class="my-footer"><span><a href="https://arxiv.org/abs/2409.02822"><b> AI agents can coordinate beyond human scale. G de Marzo, C. Castellano, D. Garcia. (2025)</b></a></span></div> 
 
 ---
 # Collective Behavior of AI Agents
 
 .center[![:scale 100%](figures/AI-society-4.svg)]
+
+---
+layout: true
+<div class="my-footer"><span><a href="https://arxiv.org/abs/2409.02822"><b> AI agents can coordinate beyond human scale. G de Marzo, C. Castellano, D. Garcia. (2025)</b></a></span></div> 
 
 ---
 
@@ -96,13 +126,37 @@ layout: true
 ---
 
 layout: true
-<div class="my-footer"><span><a href="https://arxiv.org/abs/2605.10721"> 
-<b>Conformity Generates Collective Misalignment in AI Agents Societies. G. De Marzo et al. (2026)</b></a></span></div> 
 
 ---
-# Collective Misalignment of AI Agents
 
-.center[![:scale 100%](figures/AI-society-5.svg)]
+</br>
+</br>
+</br>
+</br>
+</br>
+# 1. Collective Behavior of AI agents
+
+# **2. Risk: Collective Misalignment**
+
+# 3. Opportunity: Social Simulation
+
+---
+
+layout: true
+<div class="my-footer"><span><a href="https://www.science.org/doi/10.1126/science.adz1697"> 
+<b>How Malicious AI Swarms Can Threaten Democracy: The Fusion of Agentic AI and LLMs Marks a New Frontier in Information Warfare. Daniel Thilo Schroeder,... David Garcia, ... Jonas R. Kunst. Science (2026)</b></a></span></div> 
+
+---
+
+# AI Swarms and Collective Misalignment
+
+.center[![:scale 95%](figures/AI-society-5.svg)]
+
+---
+
+layout: true
+<div class="my-footer"><span><a href="https://arxiv.org/abs/2605.10721"> 
+<b>Conformity Generates Collective Misalignment in AI Agents Societies. G. De Marzo et al. (2026)</b></a></span></div> 
 
 ---
 
@@ -121,13 +175,28 @@ layout: true
 
 
 layout: true
-<div class="my-footer"><span><a href="https://arxiv.org/abs/2511.08592"><b> The Collective Turing Test: Large Language Models Can Generate Realistic Multi-User Discussions. A. Bouleimen, et al. (2025) </b></a> </span></div> 
 
 ---
 
-## Opportunities: Social Simulation with LLMs
+</br>
+</br>
+</br>
+</br>
+</br>
+# 1. Collective Behavior of AI agents
+
+# 2. Risk: Collective Misalignment
+
+# **3. Opportunity: Social Simulation**
+
+---
+## WHAT-IF: Social Simulation with LLMs
 
 .center[![:scale 60%](figures/WHAT-IF.png)]
+
+---
+layout: true
+<div class="my-footer"><span><a href="https://arxiv.org/abs/2511.08592"><b> The Collective Turing Test: Large Language Models Can Generate Realistic Multi-User Discussions. A. Bouleimen, et al. (2025) </b></a> </span></div> 
 
 ---
 
@@ -137,6 +206,9 @@ layout: true
 
 ---
 
+layout: true
+
+---
 # AI as Interpolator of Human Behavior
 
 .center[![:scale 90%](figures/AI4SOCIAL.svg)]
@@ -145,19 +217,16 @@ layout: true
 ---
 
 
-layout: true
-
----
 # Summary
 
+## AI needs Psychology
 - **AI agents are subject to conformity even stronger than humans**  
-<a href="https://arxiv.org/abs/2601.05384"> Conformity and Social Impact on AI Agents. 
-A. Bellina, et al. (2026) </a>
 - **AI agents can spontaneously coordinate at large scales**   
-<a href="https://arxiv.org/abs/2409.02822"> AI agents can coordinate beyond human scale. G de Marzo,et al (2025) </a>
 - **AI agents can collectively misalign with prior values**  
-<a href="https://arxiv.org/abs/2605.10721"> Conformity Generates Collective Misalignment in AI Agents Societies. G. De Marzo, A. Bellina, C. Castellano, V. Priesemann, D. Garcia. (2026)</a>
-- **Social simulation with LLMs as interpolators of known behaviors**  
-<a href="https://arxiv.org/abs/2511.08592"> The Collective Turing Test: Large Language Models Can Generate Realistic Multi-User Discussions. A. Bouleimen et al. (2025) </a>
+
+## Psychology can do more with AI
+- **Social media interaction among AI agents looks like human interaction**
+- **Social simulation with LLMs as interpolators of known behaviors**
+
 
 .center[**More at: [www.dgarcia.eu](https://dgarcia.eu)**, **[Bluesky: @dgarcia.eu](https://bsky.app/profile/dgarcia.bsky.social)**]
